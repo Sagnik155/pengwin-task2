@@ -1,0 +1,250 @@
+{
+  "name": "Center of Mass Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Sacrum Center of Mass Point 1",
+      "point": [
+        172,
+        274,
+        242
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 2",
+      "point": [
+        173,
+        280,
+        291
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 3",
+      "point": [
+        103,
+        295,
+        252
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 4",
+      "point": [
+        121,
+        282,
+        267
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 5",
+      "point": [
+        132,
+        301,
+        266
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 6",
+      "point": [
+        152,
+        282,
+        293
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 7",
+      "point": [
+        201,
+        288,
+        289
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 8",
+      "point": [
+        175,
+        226,
+        313
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 9",
+      "point": [
+        182,
+        229,
+        303
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 10",
+      "point": [
+        226,
+        240,
+        321
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 11",
+      "point": [
+        205,
+        222,
+        322
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 12",
+      "point": [
+        101,
+        303,
+        259
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 13",
+      "point": [
+        132,
+        266,
+        279
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 14",
+      "point": [
+        140,
+        290,
+        278
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 15",
+      "point": [
+        138,
+        276,
+        286
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 16",
+      "point": [
+        154,
+        218,
+        362
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 17",
+      "point": [
+        56,
+        173,
+        297
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 18",
+      "point": [
+        54,
+        199,
+        339
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 19",
+      "point": [
+        29,
+        216,
+        320
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 20",
+      "point": [
+        70,
+        149,
+        313
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 21",
+      "point": [
+        53,
+        205,
+        320
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 22",
+      "point": [
+        30,
+        208,
+        313
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 23",
+      "point": [
+        30,
+        204,
+        316
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 24",
+      "point": [
+        76,
+        150,
+        314
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 25",
+      "point": [
+        53,
+        209,
+        339
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 26",
+      "point": [
+        125,
+        233,
+        169
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 27",
+      "point": [
+        54,
+        181,
+        248
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 28",
+      "point": [
+        64,
+        175,
+        215
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 29",
+      "point": [
+        68,
+        177,
+        199
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 30",
+      "point": [
+        72,
+        175,
+        206
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Boundary Internal Margin Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Femur Boundary Internal Margin Point 1",
+      "point": [
+        92,
+        284,
+        195
+      ]
+    },
+    {
+      "name": "Femur Boundary Internal Margin Point 2",
+      "point": [
+        92,
+        296,
+        150
+      ]
+    },
+    {
+      "name": "Femur Boundary Internal Margin Point 3",
+      "point": [
+        80,
+        229,
+        134
+      ]
+    },
+    {
+      "name": "Femur Boundary Internal Margin Point 4",
+      "point": [
+        103,
+        268,
+        166
+      ]
+    },
+    {
+      "name": "Femur Boundary Internal Margin Point 5",
+      "point": [
+        71,
+        289,
+        141
+      ]
+    },
+    {
+      "name": "Femur Boundary Internal Margin Point 6",
+      "point": [
+        85,
+        287,
+        150
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

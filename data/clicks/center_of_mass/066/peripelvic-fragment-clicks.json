@@ -1,0 +1,130 @@
+{
+  "name": "Center of Mass Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Sacrum Center of Mass Point 1",
+      "point": [
+        174,
+        284,
+        277
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 2",
+      "point": [
+        171,
+        281,
+        336
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 3",
+      "point": [
+        228,
+        260,
+        351
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 4",
+      "point": [
+        212,
+        271,
+        348
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 5",
+      "point": [
+        165,
+        240,
+        345
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 6",
+      "point": [
+        149,
+        231,
+        381
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 7",
+      "point": [
+        76,
+        173,
+        261
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 8",
+      "point": [
+        65,
+        210,
+        294
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 9",
+      "point": [
+        48,
+        223,
+        294
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 10",
+      "point": [
+        73,
+        200,
+        308
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 11",
+      "point": [
+        56,
+        218,
+        306
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 12",
+      "point": [
+        86,
+        158,
+        273
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 13",
+      "point": [
+        92,
+        183,
+        312
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 14",
+      "point": [
+        141,
+        270,
+        177
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 15",
+      "point": [
+        100,
+        311,
+        224
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "name": "Center of Mass Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Sacrum Center of Mass Point 1",
+      "point": [
+        256,
+        307,
+        235
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 2",
+      "point": [
+        260,
+        302,
+        182
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 3",
+      "point": [
+        261,
+        266,
+        188
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 4",
+      "point": [
+        202,
+        292,
+        310
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 5",
+      "point": [
+        226,
+        265,
+        137
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 6",
+      "point": [
+        148,
+        217,
+        189
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 7",
+      "point": [
+        149,
+        238,
+        170
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 8",
+      "point": [
+        102,
+        243,
+        204
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 9",
+      "point": [
+        121,
+        214,
+        218
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 10",
+      "point": [
+        138,
+        229,
+        198
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 11",
+      "point": [
+        129,
+        235,
+        197
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 12",
+      "point": [
+        157,
+        219,
+        155
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

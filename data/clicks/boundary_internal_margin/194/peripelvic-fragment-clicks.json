@@ -1,0 +1,122 @@
+{
+  "name": "Boundary Internal Margin Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Sacrum Boundary Internal Margin Point 1",
+      "point": [
+        232,
+        146,
+        173
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 2",
+      "point": [
+        194,
+        54,
+        386
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 3",
+      "point": [
+        111,
+        56,
+        267
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 4",
+      "point": [
+        97,
+        46,
+        276
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 5",
+      "point": [
+        94,
+        41,
+        291
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 6",
+      "point": [
+        224,
+        137,
+        284
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 7",
+      "point": [
+        62,
+        51,
+        239
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 8",
+      "point": [
+        165,
+        129,
+        287
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 9",
+      "point": [
+        21,
+        87,
+        253
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 10",
+      "point": [
+        192,
+        106,
+        278
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 11",
+      "point": [
+        80,
+        58,
+        278
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 12",
+      "point": [
+        261,
+        119,
+        316
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 13",
+      "point": [
+        104,
+        64,
+        266
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 14",
+      "point": [
+        169,
+        76,
+        71
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

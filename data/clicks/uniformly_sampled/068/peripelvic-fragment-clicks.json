@@ -1,0 +1,122 @@
+{
+  "name": "Uniformly Sampled Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Sacrum Uniformly Sampled Point 1",
+      "point": [
+        226,
+        309,
+        248
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 2",
+      "point": [
+        175,
+        312,
+        264
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 3",
+      "point": [
+        236,
+        279,
+        176
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 4",
+      "point": [
+        232,
+        260,
+        214
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 5",
+      "point": [
+        139,
+        344,
+        256
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 6",
+      "point": [
+        219,
+        300,
+        213
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 7",
+      "point": [
+        196,
+        243,
+        357
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 8",
+      "point": [
+        236,
+        281,
+        161
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 9",
+      "point": [
+        110,
+        172,
+        203
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 10",
+      "point": [
+        55,
+        272,
+        192
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 11",
+      "point": [
+        61,
+        226,
+        205
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 12",
+      "point": [
+        63,
+        243,
+        199
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 13",
+      "point": [
+        68,
+        219,
+        215
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 14",
+      "point": [
+        73,
+        207,
+        222
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

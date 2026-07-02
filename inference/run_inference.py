@@ -1,14 +1,16 @@
+import os
+import time
 import torch
 import numpy as np
 
-from models.unet3d import PengwinUNet
+from utils.save_prediction import save_prediction
 from preprocessing.loader import PengwinLoader
-from preprocessing.preprocess import preprocess
 
+from datasets.pengwin_dataset import PengwinDataset
+from models.unet3d import PengwinUNet
 from inference.predictor import Predictor
-from utils.visualize_prediction import visualize_prediction
 
-import time
+from utils.visualize_prediction import visualize_prediction
 
 from evaluation.metrics import (
     dice_score,
@@ -16,14 +18,44 @@ from evaluation.metrics import (
     pixel_accuracy,
 )
 
-# ---------------------------------
+# -------------------------------------------------
 # Device
-# ---------------------------------
+# -------------------------------------------------
 device = torch.device(
     "mps" if torch.backends.mps.is_available() else "cpu"
 )
 
-print("Loading model...")
+print(f"\nUsing Device : {device}")
+
+# -------------------------------------------------
+# Load Dataset
+# -------------------------------------------------
+dataset = PengwinDataset(
+    data_dir="data/raw",
+    click_dir="data/clicks",
+    click_strategy="uniformly_sampled",
+    patch_size=96
+)
+
+sample = dataset[0]
+
+loader = PengwinLoader("data/raw")
+
+_, _, metadata = loader.load_case(0)
+
+image = sample["image"].unsqueeze(0).to(device)
+heatmaps = sample["heatmaps"].unsqueeze(0).to(device)
+label = sample["label"].numpy()
+
+print("\n✓ Dataset Loaded")
+
+print("Image Shape    :", image.shape)
+print("Heatmaps Shape :", heatmaps.shape)
+
+# -------------------------------------------------
+# Load Model
+# -------------------------------------------------
+print("\nLoading Model...")
 
 model = PengwinUNet()
 
@@ -40,80 +72,69 @@ predictor = Predictor(model)
 
 print("✓ Model Loaded")
 
+# -------------------------------------------------
+# Inference
+# -------------------------------------------------
+print("\nRunning Inference...")
 
-print("\nLoading CT...")
+start = time.time()
 
-loader = PengwinLoader("data/raw")
-
-image, label, _ = loader.load_case(0)
-
-image, label = preprocess(image, label)
-
-print("✓ CT Loaded")
-
-
-PATCH = 96
-
-D, H, W = image.shape
-
-z = D // 2 - PATCH // 2
-y = H // 2 - PATCH // 2
-x = W // 2 - PATCH // 2
-
-image_patch = image[
-    z:z+PATCH,
-    y:y+PATCH,
-    x:x+PATCH
-]
-
-label_patch = label[
-    z:z+PATCH,
-    y:y+PATCH,
-    x:x+PATCH
-]
-
-start_time = time.time()
-image_tensor = torch.tensor(
-    image_patch,
-    dtype=torch.float32
-).unsqueeze(0).unsqueeze(0).to(device)
-
-print("\nRunning Prediction...")
-
-prediction = predictor.predict(image_tensor)
-
-prediction = torch.argmax(
-    prediction,
-    dim=1
+prediction = predictor.predict(
+    image,
+    heatmaps
 )
 
+end = time.time()
+
 prediction = prediction.squeeze().cpu().numpy()
-end_time = time.time()
 
-print(f"Inference Time : {end_time - start_time:.3f} seconds")
+print(f"Inference Time : {end-start:.3f} sec")
 
-print("✓ Prediction Complete")
+# -------------------------------------------------
+# Metrics
+# -------------------------------------------------
+dice = dice_score(prediction, label)
+iou = iou_score(prediction, label)
+accuracy = pixel_accuracy(prediction, label)
 
-dice = dice_score(prediction, label_patch)
-iou = iou_score(prediction, label_patch)
-accuracy = pixel_accuracy(prediction, label_patch)
+print("\nEvaluation")
+print("-"*30)
 
-print("\nEvaluation Metrics")
-print("-" * 30)
 print(f"Dice Score     : {dice:.4f}")
 print(f"IoU Score      : {iou:.4f}")
 print(f"Pixel Accuracy : {accuracy:.4f}")
 
-
-slice_sums = label_patch.sum(axis=(1,2))
+# -------------------------------------------------
+# Visualization
+# -------------------------------------------------
+slice_sums = label.sum(axis=(1, 2))
 slice_id = int(np.argmax(slice_sums))
 
+os.makedirs(
+    "outputs/predictions",
+    exist_ok=True
+)
+
 visualize_prediction(
-    image_patch,
-    label_patch,
+
+    image.squeeze().cpu().numpy(),
+
+    label,
+
     prediction,
+
     slice_id,
-    save_path="outputs/predictions/case001_prediction.png"
+
+    save_path="outputs/predictions/demo_prediction.png"
+
 )
 
 print("\n✓ Visualization Saved")
+
+save_prediction(
+    prediction,
+    metadata,
+    "outputs/predictions/case001_prediction.mha"
+)
+
+print("\nDemo Complete!")

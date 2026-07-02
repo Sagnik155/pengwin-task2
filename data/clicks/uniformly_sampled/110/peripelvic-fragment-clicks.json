@@ -1,0 +1,130 @@
+{
+  "name": "Uniformly Sampled Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Sacrum Uniformly Sampled Point 1",
+      "point": [
+        228,
+        271,
+        308
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 2",
+      "point": [
+        95,
+        324,
+        291
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 3",
+      "point": [
+        222,
+        218,
+        370
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 4",
+      "point": [
+        236,
+        289,
+        360
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 5",
+      "point": [
+        290,
+        226,
+        393
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 6",
+      "point": [
+        221,
+        226,
+        339
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 7",
+      "point": [
+        204,
+        246,
+        341
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 8",
+      "point": [
+        245,
+        232,
+        363
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 9",
+      "point": [
+        283,
+        266,
+        375
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 10",
+      "point": [
+        159,
+        235,
+        187
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 11",
+      "point": [
+        89,
+        173,
+        236
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 12",
+      "point": [
+        73,
+        201,
+        243
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 13",
+      "point": [
+        262,
+        223,
+        148
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 14",
+      "point": [
+        67,
+        205,
+        237
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 15",
+      "point": [
+        80,
+        213,
+        232
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

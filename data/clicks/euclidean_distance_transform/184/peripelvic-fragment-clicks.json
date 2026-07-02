@@ -1,0 +1,146 @@
+{
+  "name": "Euclidean Distance Transform Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Sacrum Euclidean Distance Transform Point 1",
+      "point": [
+        222,
+        147,
+        151
+      ]
+    },
+    {
+      "name": "Sacrum Euclidean Distance Transform Point 2",
+      "point": [
+        196,
+        137,
+        245
+      ]
+    },
+    {
+      "name": "Sacrum Euclidean Distance Transform Point 3",
+      "point": [
+        227,
+        162,
+        237
+      ]
+    },
+    {
+      "name": "Sacrum Euclidean Distance Transform Point 4",
+      "point": [
+        196,
+        152,
+        229
+      ]
+    },
+    {
+      "name": "Sacrum Euclidean Distance Transform Point 5",
+      "point": [
+        223,
+        124,
+        244
+      ]
+    },
+    {
+      "name": "Sacrum Euclidean Distance Transform Point 6",
+      "point": [
+        220,
+        120,
+        255
+      ]
+    },
+    {
+      "name": "Sacrum Euclidean Distance Transform Point 7",
+      "point": [
+        239,
+        139,
+        220
+      ]
+    },
+    {
+      "name": "Sacrum Euclidean Distance Transform Point 8",
+      "point": [
+        256,
+        128,
+        245
+      ]
+    },
+    {
+      "name": "Sacrum Euclidean Distance Transform Point 9",
+      "point": [
+        198,
+        120,
+        252
+      ]
+    },
+    {
+      "name": "Sacrum Euclidean Distance Transform Point 10",
+      "point": [
+        195,
+        141,
+        251
+      ]
+    },
+    {
+      "name": "Left Hip Euclidean Distance Transform Point 11",
+      "point": [
+        156,
+        96,
+        293
+      ]
+    },
+    {
+      "name": "Left Hip Euclidean Distance Transform Point 12",
+      "point": [
+        67,
+        35,
+        204
+      ]
+    },
+    {
+      "name": "Right Hip Euclidean Distance Transform Point 13",
+      "point": [
+        123,
+        102,
+        91
+      ]
+    },
+    {
+      "name": "Right Hip Euclidean Distance Transform Point 14",
+      "point": [
+        186,
+        88,
+        56
+      ]
+    },
+    {
+      "name": "Right Hip Euclidean Distance Transform Point 15",
+      "point": [
+        185,
+        98,
+        68
+      ]
+    },
+    {
+      "name": "Right Hip Euclidean Distance Transform Point 16",
+      "point": [
+        211,
+        122,
+        81
+      ]
+    },
+    {
+      "name": "Right Hip Euclidean Distance Transform Point 17",
+      "point": [
+        72,
+        34,
+        179
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

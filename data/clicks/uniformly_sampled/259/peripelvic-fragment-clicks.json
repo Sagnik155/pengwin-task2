@@ -1,0 +1,26 @@
+{
+  "name": "Uniformly Sampled Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Femur Uniformly Sampled Point 1",
+      "point": [
+        110,
+        261,
+        192
+      ]
+    },
+    {
+      "name": "Femur Uniformly Sampled Point 2",
+      "point": [
+        138,
+        250,
+        126
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

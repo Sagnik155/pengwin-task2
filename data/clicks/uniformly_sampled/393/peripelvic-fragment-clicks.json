@@ -1,0 +1,50 @@
+{
+  "name": "Uniformly Sampled Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Femur Uniformly Sampled Point 1",
+      "point": [
+        111,
+        280,
+        159
+      ]
+    },
+    {
+      "name": "Femur Uniformly Sampled Point 2",
+      "point": [
+        130,
+        260,
+        145
+      ]
+    },
+    {
+      "name": "Femur Uniformly Sampled Point 3",
+      "point": [
+        128,
+        307,
+        137
+      ]
+    },
+    {
+      "name": "Femur Uniformly Sampled Point 4",
+      "point": [
+        101,
+        267,
+        126
+      ]
+    },
+    {
+      "name": "Femur Uniformly Sampled Point 5",
+      "point": [
+        121,
+        300,
+        146
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

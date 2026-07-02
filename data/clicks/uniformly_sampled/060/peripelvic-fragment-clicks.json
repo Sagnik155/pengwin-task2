@@ -1,0 +1,58 @@
+{
+  "name": "Uniformly Sampled Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Sacrum Uniformly Sampled Point 1",
+      "point": [
+        273,
+        77,
+        236
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 2",
+      "point": [
+        209,
+        100,
+        249
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 3",
+      "point": [
+        231,
+        104,
+        138
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 4",
+      "point": [
+        149,
+        155,
+        273
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 5",
+      "point": [
+        107,
+        170,
+        255
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 6",
+      "point": [
+        51,
+        136,
+        249
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

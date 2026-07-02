@@ -1,0 +1,162 @@
+{
+  "name": "Uniformly Sampled Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Sacrum Uniformly Sampled Point 1",
+      "point": [
+        226,
+        253,
+        251
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 2",
+      "point": [
+        186,
+        286,
+        280
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 3",
+      "point": [
+        153,
+        300,
+        254
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 4",
+      "point": [
+        227,
+        235,
+        269
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 5",
+      "point": [
+        215,
+        230,
+        259
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 6",
+      "point": [
+        210,
+        235,
+        258
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 7",
+      "point": [
+        198,
+        272,
+        261
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 8",
+      "point": [
+        220,
+        165,
+        354
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 9",
+      "point": [
+        84,
+        186,
+        263
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 10",
+      "point": [
+        121,
+        245,
+        310
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 11",
+      "point": [
+        117,
+        184,
+        303
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 12",
+      "point": [
+        147,
+        236,
+        314
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 13",
+      "point": [
+        207,
+        290,
+        180
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 14",
+      "point": [
+        46,
+        231,
+        202
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 15",
+      "point": [
+        71,
+        192,
+        205
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 16",
+      "point": [
+        72,
+        181,
+        209
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 17",
+      "point": [
+        73,
+        202,
+        205
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 18",
+      "point": [
+        82,
+        198,
+        211
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 19",
+      "point": [
+        87,
+        183,
+        203
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": "Center of Mass Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Sacrum Center of Mass Point 1",
+      "point": [
+        194,
+        145,
+        171
+      ]
+    },
+    {
+      "name": "Sacrum Center of Mass Point 2",
+      "point": [
+        193,
+        105,
+        227
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 3",
+      "point": [
+        131,
+        77,
+        257
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 4",
+      "point": [
+        209,
+        137,
+        244
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 5",
+      "point": [
+        64,
+        36,
+        178
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 6",
+      "point": [
+        184,
+        107,
+        246
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 7",
+      "point": [
+        83,
+        42,
+        191
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 8",
+      "point": [
+        88,
+        26,
+        189
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 9",
+      "point": [
+        72,
+        51,
+        182
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 10",
+      "point": [
+        22,
+        67,
+        190
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 11",
+      "point": [
+        31,
+        55,
+        173
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 12",
+      "point": [
+        40,
+        51,
+        180
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 13",
+      "point": [
+        204,
+        101,
+        261
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 14",
+      "point": [
+        152,
+        108,
+        252
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 15",
+      "point": [
+        155,
+        97,
+        79
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

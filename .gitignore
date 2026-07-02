@@ -25,3 +25,6 @@ data/patches/
 
 # Logs
 *.log
+
+outputs/checkpoints/
+data/raw/

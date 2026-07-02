@@ -1,0 +1,58 @@
+{
+  "name": "Center of Mass Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Femur Center of Mass Point 1",
+      "point": [
+        77,
+        251,
+        58
+      ]
+    },
+    {
+      "name": "Femur Center of Mass Point 2",
+      "point": [
+        127,
+        226,
+        109
+      ]
+    },
+    {
+      "name": "Femur Center of Mass Point 3",
+      "point": [
+        73,
+        212,
+        85
+      ]
+    },
+    {
+      "name": "Femur Center of Mass Point 4",
+      "point": [
+        137,
+        251,
+        29
+      ]
+    },
+    {
+      "name": "Femur Center of Mass Point 5",
+      "point": [
+        140,
+        254,
+        41
+      ]
+    },
+    {
+      "name": "Femur Center of Mass Point 6",
+      "point": [
+        96,
+        248,
+        114
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

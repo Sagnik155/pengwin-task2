@@ -1,11 +1,11 @@
 import os
 import SimpleITK as sitk
-import numpy as np
 
 
 class PengwinLoader:
 
     def __init__(self, data_dir):
+
         self.data_dir = data_dir
 
         self.case_list = sorted([
@@ -39,6 +39,7 @@ class PengwinLoader:
         label_array = sitk.GetArrayFromImage(label)
 
         metadata = {
+            "case_id": case,
             "spacing": image.GetSpacing(),
             "origin": image.GetOrigin(),
             "direction": image.GetDirection(),

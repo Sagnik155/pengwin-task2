@@ -1,0 +1,130 @@
+{
+  "name": "Center of Mass Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Sacrum Center of Mass Point 1",
+      "point": [
+        156,
+        298,
+        230
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 2",
+      "point": [
+        131,
+        268,
+        324
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 3",
+      "point": [
+        112,
+        237,
+        158
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 4",
+      "point": [
+        164,
+        302,
+        163
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 5",
+      "point": [
+        196,
+        277,
+        152
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 6",
+      "point": [
+        51,
+        211,
+        237
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 7",
+      "point": [
+        72,
+        188,
+        225
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 8",
+      "point": [
+        151,
+        252,
+        146
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 9",
+      "point": [
+        178,
+        253,
+        134
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 10",
+      "point": [
+        175,
+        263,
+        148
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 11",
+      "point": [
+        169,
+        222,
+        125
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 12",
+      "point": [
+        90,
+        201,
+        207
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 13",
+      "point": [
+        166,
+        249,
+        172
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 14",
+      "point": [
+        155,
+        277,
+        121
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 15",
+      "point": [
+        86,
+        195,
+        196
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

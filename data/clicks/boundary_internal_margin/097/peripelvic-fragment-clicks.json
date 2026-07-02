@@ -1,0 +1,114 @@
+{
+  "name": "Boundary Internal Margin Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Sacrum Boundary Internal Margin Point 1",
+      "point": [
+        172,
+        308,
+        290
+      ]
+    },
+    {
+      "name": "Sacrum Boundary Internal Margin Point 2",
+      "point": [
+        181,
+        289,
+        302
+      ]
+    },
+    {
+      "name": "Sacrum Boundary Internal Margin Point 3",
+      "point": [
+        186,
+        274,
+        288
+      ]
+    },
+    {
+      "name": "Sacrum Boundary Internal Margin Point 4",
+      "point": [
+        187,
+        261,
+        298
+      ]
+    },
+    {
+      "name": "Sacrum Boundary Internal Margin Point 5",
+      "point": [
+        213,
+        275,
+        316
+      ]
+    },
+    {
+      "name": "Sacrum Boundary Internal Margin Point 6",
+      "point": [
+        214,
+        263,
+        309
+      ]
+    },
+    {
+      "name": "Sacrum Boundary Internal Margin Point 7",
+      "point": [
+        199,
+        259,
+        300
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 8",
+      "point": [
+        222,
+        317,
+        330
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 9",
+      "point": [
+        70,
+        229,
+        269
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 10",
+      "point": [
+        72,
+        250,
+        284
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 11",
+      "point": [
+        42,
+        277,
+        199
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 12",
+      "point": [
+        81,
+        192,
+        235
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 13",
+      "point": [
+        95,
+        181,
+        223
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

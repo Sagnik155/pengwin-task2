@@ -1,0 +1,154 @@
+{
+  "name": "Center of Mass Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Sacrum Center of Mass Point 1",
+      "point": [
+        175,
+        146,
+        194
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 2",
+      "point": [
+        197,
+        140,
+        268
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 3",
+      "point": [
+        180,
+        95,
+        301
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 4",
+      "point": [
+        179,
+        70,
+        319
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 5",
+      "point": [
+        122,
+        103,
+        286
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 6",
+      "point": [
+        58,
+        47,
+        204
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 7",
+      "point": [
+        102,
+        39,
+        232
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 8",
+      "point": [
+        67,
+        53,
+        215
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 9",
+      "point": [
+        100,
+        116,
+        268
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 10",
+      "point": [
+        118,
+        126,
+        285
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 11",
+      "point": [
+        118,
+        132,
+        256
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 12",
+      "point": [
+        98,
+        135,
+        247
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 13",
+      "point": [
+        68,
+        111,
+        245
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 14",
+      "point": [
+        33,
+        85,
+        213
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 15",
+      "point": [
+        123,
+        100,
+        243
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 16",
+      "point": [
+        129,
+        51,
+        275
+      ]
+    },
+    {
+      "name": "Left Hip Center of Mass Point 17",
+      "point": [
+        136,
+        71,
+        243
+      ]
+    },
+    {
+      "name": "Right Hip Center of Mass Point 18",
+      "point": [
+        140,
+        109,
+        110
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

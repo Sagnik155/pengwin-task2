@@ -2,3 +2,16 @@ preprocessing:
   resample_spacing: [1.0, 1.0, 1.0]
   crop_size: [128, 128, 128]
   patch_size: [64, 64, 64]
+
+
+clicks:
+  enabled: true
+
+  # Available:
+  # uniformly_sampled
+  # center_of_mass
+  # euclidean_distance_transform
+  # boundary_internal_margin
+  type: uniformly_sampled
+
+  validate: true

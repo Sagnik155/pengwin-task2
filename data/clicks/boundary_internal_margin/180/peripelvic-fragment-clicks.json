@@ -1,0 +1,210 @@
+{
+  "name": "Boundary Internal Margin Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Sacrum Boundary Internal Margin Point 1",
+      "point": [
+        164,
+        135,
+        159
+      ]
+    },
+    {
+      "name": "Left Hip Boundary Internal Margin Point 2",
+      "point": [
+        28,
+        117,
+        230
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 3",
+      "point": [
+        159,
+        75,
+        136
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 4",
+      "point": [
+        181,
+        70,
+        64
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 5",
+      "point": [
+        220,
+        72,
+        20
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 6",
+      "point": [
+        91,
+        14,
+        173
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 7",
+      "point": [
+        128,
+        75,
+        133
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 8",
+      "point": [
+        67,
+        124,
+        117
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 9",
+      "point": [
+        124,
+        104,
+        111
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 10",
+      "point": [
+        43,
+        78,
+        152
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 11",
+      "point": [
+        29,
+        82,
+        149
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 12",
+      "point": [
+        39,
+        55,
+        168
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 13",
+      "point": [
+        73,
+        58,
+        137
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 14",
+      "point": [
+        202,
+        94,
+        77
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 15",
+      "point": [
+        191,
+        82,
+        83
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 16",
+      "point": [
+        99,
+        96,
+        95
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 17",
+      "point": [
+        132,
+        83,
+        107
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 18",
+      "point": [
+        110,
+        48,
+        136
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 19",
+      "point": [
+        168,
+        71,
+        118
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 20",
+      "point": [
+        125,
+        42,
+        138
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 21",
+      "point": [
+        75,
+        61,
+        124
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 22",
+      "point": [
+        99,
+        48,
+        127
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 23",
+      "point": [
+        100,
+        35,
+        119
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 24",
+      "point": [
+        102,
+        37,
+        129
+      ]
+    },
+    {
+      "name": "Right Hip Boundary Internal Margin Point 25",
+      "point": [
+        103,
+        30,
+        136
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

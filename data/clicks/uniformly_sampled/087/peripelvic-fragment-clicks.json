@@ -1,0 +1,186 @@
+{
+  "name": "Uniformly Sampled Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Sacrum Uniformly Sampled Point 1",
+      "point": [
+        238,
+        38,
+        210
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 2",
+      "point": [
+        135,
+        30,
+        224
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 3",
+      "point": [
+        245,
+        79,
+        282
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 4",
+      "point": [
+        102,
+        35,
+        218
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 5",
+      "point": [
+        200,
+        94,
+        179
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 6",
+      "point": [
+        180,
+        60,
+        221
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 7",
+      "point": [
+        200,
+        70,
+        249
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 8",
+      "point": [
+        164,
+        34,
+        270
+      ]
+    },
+    {
+      "name": "Sacrum Uniformly Sampled Point 9",
+      "point": [
+        262,
+        48,
+        212
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 10",
+      "point": [
+        272,
+        67,
+        144
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 11",
+      "point": [
+        113,
+        96,
+        143
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 12",
+      "point": [
+        50,
+        135,
+        185
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 13",
+      "point": [
+        31,
+        116,
+        195
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 14",
+      "point": [
+        133,
+        120,
+        154
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 15",
+      "point": [
+        108,
+        135,
+        157
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 16",
+      "point": [
+        95,
+        137,
+        156
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 17",
+      "point": [
+        108,
+        133,
+        150
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 18",
+      "point": [
+        56,
+        145,
+        192
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 19",
+      "point": [
+        40,
+        136,
+        210
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 20",
+      "point": [
+        39,
+        145,
+        206
+      ]
+    },
+    {
+      "name": "Left Hip Uniformly Sampled Point 21",
+      "point": [
+        47,
+        131,
+        207
+      ]
+    },
+    {
+      "name": "Right Hip Uniformly Sampled Point 22",
+      "point": [
+        238,
+        141,
+        384
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

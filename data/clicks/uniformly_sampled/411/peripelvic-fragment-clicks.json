@@ -1,0 +1,98 @@
+{
+  "name": "Uniformly Sampled Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Femur Uniformly Sampled Point 1",
+      "point": [
+        53,
+        258,
+        109
+      ]
+    },
+    {
+      "name": "Femur Uniformly Sampled Point 2",
+      "point": [
+        86,
+        290,
+        123
+      ]
+    },
+    {
+      "name": "Femur Uniformly Sampled Point 3",
+      "point": [
+        49,
+        249,
+        136
+      ]
+    },
+    {
+      "name": "Femur Uniformly Sampled Point 4",
+      "point": [
+        123,
+        300,
+        122
+      ]
+    },
+    {
+      "name": "Femur Uniformly Sampled Point 5",
+      "point": [
+        63,
+        255,
+        145
+      ]
+    },
+    {
+      "name": "Femur Uniformly Sampled Point 6",
+      "point": [
+        55,
+        244,
+        152
+      ]
+    },
+    {
+      "name": "Femur Uniformly Sampled Point 7",
+      "point": [
+        95,
+        291,
+        137
+      ]
+    },
+    {
+      "name": "Femur Uniformly Sampled Point 8",
+      "point": [
+        109,
+        276,
+        123
+      ]
+    },
+    {
+      "name": "Femur Uniformly Sampled Point 9",
+      "point": [
+        110,
+        280,
+        126
+      ]
+    },
+    {
+      "name": "Femur Uniformly Sampled Point 10",
+      "point": [
+        80,
+        269,
+        174
+      ]
+    },
+    {
+      "name": "Femur Uniformly Sampled Point 11",
+      "point": [
+        92,
+        260,
+        100
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}

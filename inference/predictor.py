@@ -1,15 +1,37 @@
-"""Prediction utilities."""
+"""
+Prediction utilities for PENGWIN Task 2.
+"""
 
 import torch
 
 
 class Predictor:
-    """Simple prediction wrapper."""
+    """
+    Wrapper around the click-conditioned UNet.
+    """
 
-    def __init__(self, model: torch.nn.Module) -> None:
+    def __init__(self, model: torch.nn.Module):
+
         self.model = model
 
-    def predict(self, image: torch.Tensor) -> torch.Tensor:
+    def predict(
+        self,
+        image: torch.Tensor,
+        heatmaps: torch.Tensor
+    ) -> torch.Tensor:
+
         self.model.eval()
+
         with torch.no_grad():
-            return self.model(image)
+
+            prediction = self.model(
+                image,
+                heatmaps
+            )
+
+            prediction = torch.argmax(
+                prediction,
+                dim=1
+            )
+
+        return prediction

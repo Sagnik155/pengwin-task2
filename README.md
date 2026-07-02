@@ -1,175 +1,391 @@
-# PENGWIN 2026 – Automatic Peripelvic Fracture CT Segmentation
+# PENGWIN 2026 Task 2 — Interactive Peripelvic Fracture Segmentation
+
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+
+![PyTorch](https://img.shields.io/badge/PyTorch-2.x-red)
+
+![MONAI](https://img.shields.io/badge/MONAI-Latest-green)
+
+![Platform](https://img.shields.io/badge/Platform-Apple%20Silicon-lightgrey)
+
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
+<p align="center">
+  <img src="docs/architecture.png" width="850">
+</p>
 
 ## Overview
 
-This repository contains a prototype implementation for **Task 1 of the PENGWIN 2026 Challenge**, focusing on the automatic segmentation of peripelvic fracture CT scans using a 3D deep learning pipeline.
+This repository contains an implementation of an **interactive deep learning framework** for **Task 2 of the PENGWIN 2026 Challenge** (MICCAI 2026 Satellite Event).
 
-The project demonstrates the complete workflow from medical image loading to model training, inference, visualization, and evaluation.
+Unlike fully automatic segmentation, Task 2 introduces **interactive user guidance** in the form of manually placed click annotations. These clicks provide approximate fragment locations, enabling the network to resolve fracture ambiguities that are difficult to distinguish using CT appearance alone.
 
-> **Current Status:** Prototype implementation for demonstration and future competition development.
-
----
-
-## Dataset
-
-- **Challenge:** PENGWIN 2026 Task 1
-- **Modality:** 3D CT (.mha)
-- **Training Cases:** 340
-- **Test Cases:** 160 (organizer-held)
-- **Labels:**
-  - 0 → Background
-  - 1–50 → Sacrum fragments
-  - 51–100 → Left Hip fragments
-  - 101–150 → Right Hip fragments
-  - 151–200 → Femur fragments
+The framework extends a **3D Attention Boundary-Based Binary Classification (ABBC) UNet** by incorporating **click-conditioned Gaussian heatmaps** as additional input channels.
 
 ---
 
-## Project Pipeline
+## Challenge Task
+
+### Input
+
+- 3D Pelvic CT Scan (`.mha`)
+- Click Annotation JSON
+  - One click per fracture fragment
+  - Coordinates provided in voxel space
+
+### Output
+
+Voxel-wise segmentation mask (`.mha`)
+
+| Label Range | Anatomy |
+|-------------|---------|
+| 0 | Background |
+| 1 – 50 | Sacrum Fragments |
+| 51 – 100 | Left Hip Fragments |
+| 101 – 150 | Right Hip Fragments |
+| 151 – 200 | Femur Fragments |
+
+---
+
+# Pipeline
 
 ```
-CT Scan (.mha)
-        │
-        ▼
-Data Loading
-        │
-        ▼
-Preprocessing
-        │
-        ▼
-Foreground Patch Sampling
-        │
-        ▼
-3D U-Net (MONAI)
-        │
-        ▼
-Training
-        │
-        ▼
-Checkpoint Generation
-        │
-        ▼
-Inference
-        │
-        ▼
-Prediction Visualization
-        │
-        ▼
-Evaluation Metrics
-```
-
----
-
-## Current Features
-
-- Medical image loading using SimpleITK
-- CT intensity normalization
-- Body cropping
-- Foreground-aware patch extraction
-- 3D U-Net using MONAI
-- Model training with DiceCE loss
-- Inference pipeline
-- Prediction visualization
-- Dice Score
-- IoU Score
-- Pixel Accuracy
-
----
-
-## Repository Structure
-
-```
-configs/
-data/
-datasets/
-evaluation/
-inference/
-models/
-outputs/
-postprocessing/
-preprocessing/
-tests/
-training/
-utils/
+                    CT Volume
+                         │
+                         ▼
+                 Preprocessing
+                         │
+                         ▼
+               Click JSON Parser
+                         │
+                         ▼
+          Coordinate Transformation
+                         │
+                         ▼
+      3D Gaussian Heatmap Generation
+                         │
+                         ▼
+      CT + Heatmap Channel Concatenation
+                         │
+                         ▼
+          Click-Conditioned ABBC UNet
+                         │
+                         ▼
+              Voxel-wise Prediction
+                         │
+                         ▼
+        Post-processing & Evaluation
 ```
 
 ---
 
-## Prototype Results
+# Repository Structure
 
-The current prototype demonstrates:
+```
+pengwin2026/
 
-- End-to-end deep learning pipeline
-- Successful model training
-- Checkpoint generation
-- Prediction generation
-- Visualization
-- Evaluation metrics
-
----
-
-## Current Limitations
-
-This repository represents a prototype implementation.
-
-The following competition features are planned for future work:
-
-- Adaptive Border-Boundary-Core (ABBC) representation
-- Dynamic boundary thickness
-- Instance reconstruction
-- Watershed post-processing
-- Connected-component labeling
-- Small-fragment enhancement
-- Deep supervision
-- Sliding-window full-volume inference
-
----
-
-## Technologies
-
-- Python 3.10
-- PyTorch
-- MONAI
-- SimpleITK
-- NumPy
-- Matplotlib
+├── configs/
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   ├── patches/
+│   └── clicks/
+│
+├── datasets/
+├── preprocessing/
+├── models/
+├── training/
+├── inference/
+├── evaluation/
+├── losses/
+├── postprocessing/
+├── utils/
+├── tests/
+│
+├── outputs/
+│   ├── checkpoints/
+│   └── predictions/
+│
+├── demo.py
+├── README.md
+└── requirements.txt
+```
 
 ---
 
-## Running the Project
+# Project Features
 
-### Train
+- 3D Medical Image Segmentation
+- Interactive Click Guidance
+- Gaussian Heatmap Encoding
+- Click-aware Patch Sampling
+- 25-channel Input UNet
+- Training & Validation Pipeline
+- MPS (Apple Silicon) Support
+- Prediction Export (`.mha`)
+- Visualization Utilities
+- Modular Project Structure
+
+---
+
+# Model Architecture
+
+## Base Network
+
+- MONAI 3D UNet
+- Residual Blocks
+- Encoder-Decoder Architecture
+- Skip Connections
+
+## Input
+
+```
+1 CT Channel
++
+24 Click Heatmap Channels
+-------------------------
+25 Total Input Channels
+```
+
+## Output
+
+Four-class ABBC segmentation
+
+- Background
+- Bone Core
+- Boundary
+- Border
+
+---
+
+# Click Conditioning
+
+Each click annotation is converted into a volumetric Gaussian heatmap.
+
+```
+Click
+      ↓
+3D Gaussian
+      ↓
+Heatmap Channel
+      ↓
+Stacked Heatmaps
+      ↓
+Network Input
+```
+
+Advantages
+
+- Explicit spatial guidance
+- Reduced fragment ambiguity
+- Improved interactive segmentation
+- Minimal computational overhead
+
+---
+
+# Training Strategy
+
+## Patch Size
+
+```
+96 × 96 × 96
+```
+
+## Patch Sampling
+
+- 60% Click-centered
+- 20% Foreground
+- 20% Random
+
+## Optimizer
+
+AdamW
+
+Learning Rate
+
+```
+1e-4
+```
+
+Loss
+
+- Dice Cross Entropy Loss (MONAI)
+
+Validation
+
+- Automatic validation every epoch
+- Best model checkpoint
+- Latest checkpoint
+
+---
+
+# Hardware
+
+Developed and tested on
+
+**Apple MacBook Air M5**
+
+- Apple Silicon GPU
+- PyTorch MPS Backend
+- 16 GB Unified Memory
+
+No CUDA required.
+
+---
+
+# Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/<username>/pengwin2026-task2.git
+
+cd pengwin2026-task2
+```
+
+Create environment
+
+```bash
+python -m venv .venv
+```
+
+Activate
+
+macOS
+
+```bash
+source .venv/bin/activate
+```
+
+Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+# Training
 
 ```bash
 python -m training.trainer
 ```
 
-### Inference
+Outputs
+
+```
+outputs/checkpoints/
+
+best_model.pth
+
+latest_model.pth
+```
+
+---
+
+# Inference
 
 ```bash
 python -m inference.run_inference
 ```
 
-### Demo
+Outputs
+
+```
+outputs/predictions/
+
+prediction.mha
+
+prediction.png
+```
+
+---
+
+# Demo
+
+Run the complete inference pipeline
 
 ```bash
 python demo.py
 ```
 
----
+The demo performs
 
-## Future Work
-
-This prototype will be extended toward a full competition-ready implementation by integrating:
-
-- ABBC segmentation targets
-- Instance-aware post-processing
-- Advanced loss functions
-- Full-volume inference
-- Docker packaging for Grand Challenge submission
+- CT Loading
+- Click Parsing
+- Heatmap Generation
+- Interactive Segmentation
+- Prediction Visualization
+- Metric Computation
+- Prediction Export
 
 ---
 
-## Authors
+# Evaluation
 
-Developed as part of the PENGWIN 2026 Challenge prototype.
+Current metrics include
+
+- Dice Score
+- IoU
+- Pixel Accuracy
+
+Future versions will include
+
+- IoU-F
+- ASSD
+- Hausdorff Distance
+- Interactive Click Evaluation
+
+---
+
+# Future Work
+
+- Click Consistency Loss
+- Transformer-based Click Encoding
+- Curriculum Learning
+- Docker Submission Pipeline
+- Grand Challenge Integration
+- Mixed Precision Training
+- Multi-click Interaction
+
+---
+
+# Technologies
+
+- Python
+- PyTorch
+- MONAI
+- NumPy
+- SimpleITK
+- Matplotlib
+- tqdm
+
+---
+
+# Acknowledgements
+
+Developed for
+
+**PENGWIN 2026 Challenge**
+
+MICCAI 2026 Satellite Event
+
+using the publicly released training dataset and challenge specifications.
+
+---
+
+# License
+
+This project is released under the MIT License.
+
+---
+
+# Author
+
+**Sagnik Sinha**
+
+Department of Computer Science & Engineering (Artificial Intelligence)
+
+Interactive Medical Image Analysis
+
+2026

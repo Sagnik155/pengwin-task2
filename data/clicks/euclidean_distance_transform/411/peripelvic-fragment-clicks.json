@@ -1,0 +1,98 @@
+{
+  "name": "Euclidean Distance Transform Points of Interest",
+  "type": "Multiple Points",
+  "points": [
+    {
+      "name": "Femur Euclidean Distance Transform Point 1",
+      "point": [
+        0,
+        258,
+        101
+      ]
+    },
+    {
+      "name": "Femur Euclidean Distance Transform Point 2",
+      "point": [
+        100,
+        296,
+        125
+      ]
+    },
+    {
+      "name": "Femur Euclidean Distance Transform Point 3",
+      "point": [
+        52,
+        240,
+        137
+      ]
+    },
+    {
+      "name": "Femur Euclidean Distance Transform Point 4",
+      "point": [
+        124,
+        297,
+        121
+      ]
+    },
+    {
+      "name": "Femur Euclidean Distance Transform Point 5",
+      "point": [
+        61,
+        245,
+        130
+      ]
+    },
+    {
+      "name": "Femur Euclidean Distance Transform Point 6",
+      "point": [
+        57,
+        258,
+        148
+      ]
+    },
+    {
+      "name": "Femur Euclidean Distance Transform Point 7",
+      "point": [
+        96,
+        286,
+        134
+      ]
+    },
+    {
+      "name": "Femur Euclidean Distance Transform Point 8",
+      "point": [
+        112,
+        278,
+        119
+      ]
+    },
+    {
+      "name": "Femur Euclidean Distance Transform Point 9",
+      "point": [
+        109,
+        281,
+        128
+      ]
+    },
+    {
+      "name": "Femur Euclidean Distance Transform Point 10",
+      "point": [
+        88,
+        244,
+        165
+      ]
+    },
+    {
+      "name": "Femur Euclidean Distance Transform Point 11",
+      "point": [
+        87,
+        253,
+        110
+      ]
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0
+  }
+}
